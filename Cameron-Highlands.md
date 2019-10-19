@@ -15,13 +15,14 @@ http://www.flickr.com/photos/jdlrobson/4361784813/
 Firstly... we couldn't find it. We had spent the morning in a mossy forest as part of a tour. Our excellent guide knew lots about this forest and the plants within. He was also a little sadistic when it comes to cicadas - on the drive back he dangled a cicada out of the window as he drove. If you've heard the soothing sounds of many cicadas, I can assure you the sound a cicada 4 feet away from you being dangled out of the window is not a sound you want to hear again.
 
 It wasn't part of the tour but I saw some awesome butterfly/moth things. As you can imagine seeing magnificient creatures like this 
-[img[http://farm5.static.flickr.com/4045/4362499628_83fe8f29b2.jpg]]
+![image,](http://farm5.static.flickr.com/4045/4362499628_83fe8f29b2.jpg)
 and this
-[img[http://farm3.static.flickr.com/2751/4362499626_e407ce61e4.jpg]]
+[img](http://farm3.static.flickr.com/2751/4362499626_e407ce61e4.jpg)
 make one want to go hiking. So we asked our knowledge guide for the best route to take and how to find it.
 His directions were not as good as his knowledge.
 
-!Getting lost
+### Getting lost
+
 What followed was about 1 hour trying to discover the starting point of trek 2. This in itself was the challenge and the reason for my Cameron Highlands memories. First of all we ended up walking in to what seemed to be a residential zone. We walked up a steep hill and a dog from a nearby house came out and barked at us. Now I get paranoid at dogs in foreign countries. Firstly a dog can smell fear whatever country it is from, and two rabies is a scary virus and I assume all foreign dogs on their own to have it. Scared out of my wits I tried to keep my composure and walk past the dog to join the trek 2 walk. I made it. Relieved that I had done so I continued up the path with Dan, until we came to what appeared to be... a greenhouse. Now I'm no expert but I have never seen a greenhouse on a trek of any sorts. We considered for a moment that maybe beyond the greenhouse was trek 2, but as we walked on, we suddenly heard the scary sound of bees. We looked up to see loads of the things. This was certainly not the way to trek 2, so we turned and walked back.. only oh yeh.. there was that dog. The dog this time was equally ferocious barking at us like crazy. We chose our moment and walked past. As we did we noticed residents in the house. Instantly I lost fear in the dog as it became clear the dog was there's. I puckered up courage and asked for directions to trek 2.
 
 I don't speak Malaysia. She didn't speak English. Although she pointed to where trek 2 was - but it wasn't clear where she was pointing. There was 2 places she could have pointed - we had a rough direction but not a clear one. So we walked up the first path that it could have been. Walked for a while and then realised this was also the wrong way. We returned and even asked her again. It was now clear it wasn't the direction we just took but the other direction.
