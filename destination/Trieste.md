@@ -1,3 +1,3 @@
 # Trieste, Italy
-A flight into here is £23 with Ryanair.. good for (Croatia)[Croatia]
+A flight into here is £23 with Ryanair.. good for [Croatia](Croatia)
 

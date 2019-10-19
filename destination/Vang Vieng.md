@@ -11,5 +11,5 @@ Get the "happy menu" instead.
 Either ask for the food menu which you meant, or continue to have happy things.
 Sleep and repeat the process.
 
-Breaking out of this process is very difficult as I found (as usually you get up around 11am which means you miss the bus to (Luang Prabang] or [Vientaine]. I had to leave behind my 2 travel buddies and their hangovers to make sure I made it. But it was well worth it. [Luang Prabang|Luang Prabang, Laos)[Luang Prabang] or [Vientaine]. I had to leave behind my 2 travel buddies and their hangovers to make sure I made it. But it was well worth it. [Luang Prabang|Luang Prabang, Laos] in particular I thought was wonderful...
+Breaking out of this process is very difficult as I found [as usually you get up around 11am which means you miss the bus to (Luang Prabang] or [Vientaine]. I had to leave behind my 2 travel buddies and their hangovers to make sure I made it. But it was well worth it. [Luang Prabang|Luang Prabang, Laos](Luang Prabang] or [Vientaine]. I had to leave behind my 2 travel buddies and their hangovers to make sure I made it. But it was well worth it. [Luang Prabang|Luang Prabang, Laos) in particular I thought was wonderful...
 

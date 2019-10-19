@@ -19,7 +19,7 @@ However you like me may remember it from the Guinness advert.
 
 http://www.youtube.com/v/9L4MOHpOLWo?fs=1&amp;hl=en_US&amp;color1=0x234900&amp;color2=0x4e9e00
 
-The next part of our memorable trip involved staying at (the longhouse adventure|http://www.longhouseadventure.com/)[the longhouse adventure|http://www.longhouseadventure.com/] in Annah Rais.
+The next part of our memorable trip involved staying at [the longhouse adventure|http://www.longhouseadventure.com/](the longhouse adventure|http://www.longhouseadventure.com/) in Annah Rais.
 
 After more trekking this time involving a small encounter with a leech and amazing scenery like this:
 <html>
