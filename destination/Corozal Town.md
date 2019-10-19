@@ -1,5 +1,5 @@
 # Corozal, Belize
-[[Sleep?|http://www.tripadvisor.com/Hotel_Review-g291973-d1045344-Reviews-The_Sea_Breeze_Hotel-Corozal_Town_Corozal.html]]
+[Sleep?|http://www.tripadvisor.com/Hotel_Review-g291973-d1045344-Reviews-The_Sea_Breeze_Hotel-Corozal_Town_Corozal.html]
 
 Corozal Town in Northern Belize lies on the Caribbean Sea, 9 miles from the Mexican border. It has a population of approximately 8,100, and is the capital of the district of Corozal.
 Very regular buses are available between Corozal Town and Chetumal in Mexico, running about every 20 or 30 minutes during thhe day. The journey lasts about 1 hour and costs around US$1.25.

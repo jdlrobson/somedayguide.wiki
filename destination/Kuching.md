@@ -16,11 +16,10 @@ While trekking in the jungle I encountered a scary looking scorpion (luckily dea
 <a href="http://www.flickr.com/photos/jdlrobson/3308174037/" title="Mudskipper Army in Borneo by rakugo, on Flickr"><img src="http://farm4.static.flickr.com/3479/3308174037_f824dbdcb3.jpg" width="500" height="375" alt="Mudskipper Army in Borneo" /></a>
 </html>
 However you like me may remember it from the Guinness advert.
-<html>
-<object width="480" height="385"><param name="movie" value="http://www.youtube.com/v/9L4MOHpOLWo?fs=1&amp;hl=en_US&amp;color1=0x234900&amp;color2=0x4e9e00"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="http://www.youtube.com/v/9L4MOHpOLWo?fs=1&amp;hl=en_US&amp;color1=0x234900&amp;color2=0x4e9e00" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="480" height="385"></embed></object>
-</html>
 
-The next part of our memorable trip involved staying at [[the longhouse adventure|http://www.longhouseadventure.com/]] in Annah Rais.
+http://www.youtube.com/v/9L4MOHpOLWo?fs=1&amp;hl=en_US&amp;color1=0x234900&amp;color2=0x4e9e00
+
+The next part of our memorable trip involved staying at (the longhouse adventure|http://www.longhouseadventure.com/)[the longhouse adventure|http://www.longhouseadventure.com/] in Annah Rais.
 
 After more trekking this time involving a small encounter with a leech and amazing scenery like this:
 <html>

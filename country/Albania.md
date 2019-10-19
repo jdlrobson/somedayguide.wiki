@@ -1,7 +1,7 @@
 # Albania
 I loved Albania.
 
-I went to [[Sarandë, Albania]]
+I went to (Sarandë)[Sarandë]
 
 Here are some images from my trip
 

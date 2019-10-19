@@ -1,5 +1,5 @@
 # Cameroon
-The country name comes from a corrupted version of the Portuguese word for prawns. You can see  lots of prawns swimming up the river in [[Douala, Cameron]] in November.
+The country name comes from a corrupted version of the Portuguese word for prawns. You can see  lots of prawns swimming up the river in (Douala)[Douala] in November.
 
 http://en.wikipedia.org/wiki/Fon_of_Bafut
 

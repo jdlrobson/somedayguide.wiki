@@ -13,6 +13,6 @@ Hong Kong was pretty much how I expected:
 There was also great walking on grass island:
 ![image](http://farm5.static.flickr.com/4064/4631800020_79215de6be.jpg)
 
-Photos on this page can be found on flickr [[here|http://www.flickr.com/photos/jdlrobson/4631201239/sizes/m/in/photostream/]] and [[here|http://www.flickr.com/photos/jdlrobson/4631800020/sizes/m/in/photostream/]].
+Photos on this page can be found on flickr (here|http://www.flickr.com/photos/jdlrobson/4631201239/sizes/m/in/photostream/] and [here|http://www.flickr.com/photos/jdlrobson/4631800020/sizes/m/in/photostream/)[here|http://www.flickr.com/photos/jdlrobson/4631201239/sizes/m/in/photostream/] and [here|http://www.flickr.com/photos/jdlrobson/4631800020/sizes/m/in/photostream/].
 
 

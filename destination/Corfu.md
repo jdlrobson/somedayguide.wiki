@@ -12,7 +12,7 @@ http://www.thecorfutrail.com/gallery.html#1
 * sidari most popular tourist destination, sand beaches, very beautiful, canal, stone arch for swimming through, also sunset beach. most excursions are from here
 
 ![image](http://farm1.static.flickr.com/32/51119765_c52ce07d4c.jpg)
-Canal D'amour from [[personalspokesman|http://www.flickr.com/photos/personalspokesman/51119765/sizes/m/in/photostream/]].
+Canal D'amour from (personalspokesman|http://www.flickr.com/photos/personalspokesman/51119765/sizes/m/in/photostream/)[personalspokesman|http://www.flickr.com/photos/personalspokesman/51119765/sizes/m/in/photostream/].
 
 * paleokastritsa - expensive, aimed at older richer couples
 matt says go to ereikoussa - water beautiful - sly stallone has a place here - dolphins visible from boat from Corfu.

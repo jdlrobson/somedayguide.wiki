@@ -11,13 +11,13 @@ Read more: http://www.igougo.com/review-r1206496-Cockscomb_Jaguar_Preserve.html#
 <<image "http://farm1.static.flickr.com/41/125363594_c6e2550f7f.jpg" width:500>>
 
 Ben's favourite part.
-[[official site|http://www.belizeaudubon.org/protected_areas/cockscomb-basin-wildlife-sanctuary.html]]
+[official site|http://www.belizeaudubon.org/protected_areas/cockscomb-basin-wildlife-sanctuary.html]
 
 reading.. http://www.travbuddy.com/travel-blogs/15578/Cockscomb-Basin-Wildlife-Sanctuary-3
 
-tours arranged in [[Maya Centre]] via any bus along the southern highway. about US$55 for a day tour night tour is US$25 with chance to see anteaters
+tours arranged in (Maya Centre)[Maya Centre] via any bus along the southern highway. about US$55 for a day tour night tour is US$25 with chance to see anteaters
 
 http://ambergriscaye.com/pages/town/parkcockscomb.html
 
-Cockscomb is reached from the Southern Highway down the turn off at the [[Maya Center]] village. It's not that clearly signed posted so look out. The bus from Dangriga or Belize will get you this far, which leaves a ''five mile walk'' to the reserve headquarters. Taxis and tours also run from Dangriga (25 miles northeast) and many resorts in the area run their own trips (although these are not cheap).
+Cockscomb is reached from the Southern Highway down the turn off at the (Maya Center)[Maya Center] village. It's not that clearly signed posted so look out. The bus from Dangriga or Belize will get you this far, which leaves a ''five mile walk'' to the reserve headquarters. Taxis and tours also run from Dangriga (25 miles northeast) and many resorts in the area run their own trips (although these are not cheap).
 

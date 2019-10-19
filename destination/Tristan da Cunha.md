@@ -7,7 +7,7 @@ Great aerial photos:
 http://www.tristandc.com/aerialtristan.php
 
 Travelling here:
-http://wikitravel.org/en/Tristan_da_Cunha
+http://wikivoyage.org/en/Tristan_da_Cunha
 
 
 
