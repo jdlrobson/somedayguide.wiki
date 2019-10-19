@@ -17,7 +17,7 @@ Firstly... we couldn't find it. We had spent the morning in a mossy forest as pa
 It wasn't part of the tour but I saw some awesome butterfly/moth things. As you can imagine seeing magnificient creatures like this 
 ![image,](http://farm5.static.flickr.com/4045/4362499628_83fe8f29b2.jpg)
 and this
-[img](http://farm3.static.flickr.com/2751/4362499626_e407ce61e4.jpg)
+![img](http://farm3.static.flickr.com/2751/4362499626_e407ce61e4.jpg)
 make one want to go hiking. So we asked our knowledge guide for the best route to take and how to find it.
 His directions were not as good as his knowledge.
 
