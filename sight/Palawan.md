@@ -1,4 +1,3 @@
-# Palawan, Philippines
 [This site|http://americanindavao.com] has this perfect picture which explains why I want to go to Palawan.
 
 ![image](http://americanindavao.com/blog/wp-content/uploads/2009/08/palawan-1.jpg)

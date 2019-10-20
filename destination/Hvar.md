@@ -1,3 +1,2 @@
-# Hvar, Croatia
 Pretty island
 

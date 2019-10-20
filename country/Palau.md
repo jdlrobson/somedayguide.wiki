@@ -1,4 +1,3 @@
-# Palau
 Palau [Belau) (1](1) is a group of islands in the Micronesia area of Oceania, to the southeast of the Philippines.
 
 It is a very warm island with a massive [lake full of jellyfish that apparently people snorkel in|http://en.wikipedia.org/wiki/Jellyfish_Lake](lake full of jellyfish that apparently people snorkel in|http://en.wikipedia.org/wiki/Jellyfish_Lake)

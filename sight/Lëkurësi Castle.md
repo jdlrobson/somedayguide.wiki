@@ -1,4 +1,3 @@
-# Lekursi Castle, Albania
 great views of butrint lake, corfu and the beaches around Albania from the castle.
 ![image](http://farm7.static.flickr.com/6025/5914908102_c998f6d6eb.jpg)
 [link|http://www.flickr.com/photos/jdlrobson/5914908102/in/photostream/]

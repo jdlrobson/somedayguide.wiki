@@ -1,4 +1,3 @@
-# Orange Walk, Belize
 Staying in [Hotel De la Fuente, Orange Walk](Hotel De la Fuente, Orange Walk)
 
 Book a day trip to [Lamanai, Belize](Lamanai, Belize) via river which is apparently unmissable.

@@ -1,4 +1,3 @@
-# Hong Kong
 For those of you going to Hong Kong in February. Beware the fog!
 My trip here was blighted by bad weather.
 

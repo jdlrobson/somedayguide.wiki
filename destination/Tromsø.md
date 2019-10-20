@@ -1,4 +1,3 @@
-# Tromsø, Norway
 Seeing the northern lights, or the aurora borealis, as they are also known, is a jaw-dropping and mystical moment.
 
 The lights are at their most frequent in late autumn and winter/early spring. 

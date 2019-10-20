@@ -1,4 +1,3 @@
-# Donsol, Philippines
 The place to see whale sharks. They grow up to 18m in length and spottings are common between January and May.
 
 they're big things!

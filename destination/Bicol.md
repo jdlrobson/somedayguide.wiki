@@ -1,4 +1,3 @@
-# Bicol, Philippines
 Be overshadowed by a beautiful volcano"
 
 The [Mayon Volcano](http://en.wikipedia.org/wiki/Mayon_Volcano) is ''active''.

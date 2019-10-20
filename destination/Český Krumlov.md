@@ -1,4 +1,3 @@
-# Cesky Krumlov, Czech Republic
 This was the highlight of our Europe trip.
 
 Cesky Krumlov is a lovely little town with a castle next to a river.

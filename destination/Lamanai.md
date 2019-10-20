@@ -1,4 +1,3 @@
-# Lamanai, Belize
 Go to the Mask Temple and the High Temple
 
 <<image "http://farm2.static.flickr.com/1386/4730067996_8c384b31b4.jpg" width:500>>

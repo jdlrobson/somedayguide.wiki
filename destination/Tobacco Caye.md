@@ -1,4 +1,3 @@
-# Tobacco Caye, Belize
 Tobacco Caye is a tiny island off the coast of Belize, popular with budget travelers. Hammocks, novels, group meals and a healthy dose of snorkeling are likely to fill your day, on one of the few islands that won't break the bank in a country that normally excels at doing so.
 
 Smaller than [Caye Caulker, Belize](Caye Caulker, Belize) but more chilled out.
@@ -14,7 +13,7 @@ Boats make the journey from Dangriga in about 20-30 minutes and charge Bz$30/per
 
 From Tobacco Caye, at least one boat usually leaves around 9am each morning heading back to Dangriga. If you're interested in heading somewhere else like Glovers Reef or Thatch Caye you may be able to hire a boat to take you direct, or ride along with some snorkelers who are heading there, which saves a trip back to Dangriga.
 
-!Get out
+**Get out**
 Thatch Caye resort can be stayed in for US$ 351.00 per night (for 2 people)
 
 * http://www.flickr.com/photos/jdlrobson/5555722761/sizes/m/in/photostream/

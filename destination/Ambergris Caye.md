@@ -1,4 +1,3 @@
-# San Pedro, Belize
 La Isla Bonita aka Ambergris Caye
 
 Manatee watching is possible here.
@@ -12,6 +11,5 @@ snorkeling, drinking and generally having a great time rather than paying a fort
 Belize does not need to be expensive, sometimes the discount travel option is the perfect alternative for a cheap 
 vacation.
 
-# Ambergris Caye, Belize
 
 

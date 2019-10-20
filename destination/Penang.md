@@ -1,4 +1,3 @@
-# Penang, Malaysia
 <<<
 "I am just about to fall asleep. I am convinced this bed has bed bugs despite no evidence. There is a metal frame with a mattress with one sheet on it and nothing else. My mother would have a fit that there is not even a mattress cover. I have spread a slightly damp towel in the hope that this will form a layer of protection of some sort but there is not even a mosquito net so attack from mosquitos from above is more than possible."
 <<<

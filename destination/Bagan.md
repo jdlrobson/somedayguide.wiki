@@ -1,4 +1,3 @@
-# Bagan, Myanmar
 
 Some useful links:
 http://www.telegraph.co.uk/travel/destinations/asia/burma/8639453/Burma-A-backpackers-guide.html

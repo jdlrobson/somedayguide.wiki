@@ -1,4 +1,3 @@
-# Kiev, Ukraine
 Kiev gets warm around April time [5-14℃), in May (11-21℃), June (14-24℃) - (see bbc weather|http://www.bbc.co.uk/weather/world/city_guides/results.shtml?tt=TT004500](see bbc weather|http://www.bbc.co.uk/weather/world/city_guides/results.shtml?tt=TT004500)
 This appears to coincide with expensive planes.
 
@@ -16,7 +15,7 @@ There are also some rather interesting statues here. Such as the Motherland Kiev
 ![image](http://mw2.google.com/mw-panoramio/photos/medium/3281962.jpg)
 ![image](http://mw2.google.com/mw-panoramio/photos/medium/37949261.jpg)
 
-!Get in
+**Get in**
 It is a 24 hr train ride from [Berlin, Germany](Berlin, Germany)
 10hr from [Moscow, Russia](Moscow, Russia)
 

@@ -1,4 +1,3 @@
-# Riga, Latvia
 Things to do:
 * Airport transfer in an old soviet car: http://www.riga-hostel.com/en/show/event/hostel-soviet-car-transfer
 * go canoeing http://www.riga-hostel.com/en/show/event/riga-canoe-trip-1

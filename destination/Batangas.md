@@ -1,4 +1,3 @@
-# Batangas, Philippines
 Only 2.5 hours away from [Manila, Philippines](Manila, Philippines).
 Batangas has a large port with boats going almost everywhere in the Philippines.
 http://wikivoyage.org/en/Batangas

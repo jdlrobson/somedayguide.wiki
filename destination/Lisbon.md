@@ -1,4 +1,3 @@
-# Lisboa, Portugal
 I loveeeeee Lisboa. It's so awesome.
 
 We stayed near Rossio in [Lisbon Story Guesthouse|http://www.lisbonstoryguesthouse.com/]. It was set in a really interesting square. One morning there were lots of African people hanging around, selling fruit and chatting. There is also this great tiny shop in the square which sells drinks in the evening called [a ginjinha|http://www.panoramio.com/photo/42291662](Lisbon Story Guesthouse|http://www.lisbonstoryguesthouse.com/]. It was set in a really interesting square. One morning there were lots of African people hanging around, selling fruit and chatting. There is also this great tiny shop in the square which sells drinks in the evening called [a ginjinha|http://www.panoramio.com/photo/42291662) - much recommended.

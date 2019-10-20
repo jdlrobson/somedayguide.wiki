@@ -1,4 +1,3 @@
-# Hallstatt, Austria
 Hallstatt in Austria is something out of a dream.
 
 The view was awesome

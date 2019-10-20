@@ -1,4 +1,3 @@
-# Cockscomb Basin Forest Reserve
 From http://www.igougo.com/review-r1206496-Cockscomb_Jaguar_Preserve.html
 Going south past Dangriga you will come to Maya Center, a Mayan village and craft center. Hop off the bus and buy yourself a ticket to Cockscomb Jaguar Preserve ($5 in the craft center building). They can also get you a taxi. This is the tricky part: the taxi costs $12.50 one way into the park (which is 6 miles west of Maya Center). If you have time, you might try to hitch a ride into the park. If you have the energy, you could walk. It’s a nice, quiet walk along a private road. 
 

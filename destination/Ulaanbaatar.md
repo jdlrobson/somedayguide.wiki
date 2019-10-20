@@ -1,4 +1,3 @@
-# Ulaanbaatar, Mongolia
 See [Mongolia](Mongolia)
 
 Apparently this is a good jumping off point for:

@@ -1,4 +1,3 @@
-# Kuching, Malaysia
 I spent my 24th birthday and the surrounding days in 2009 in Borneo in a place called Kuching.
 
 It's a bit of an odd place as it has the most cat statues per square mile of any time I have ever seen.

@@ -1,4 +1,3 @@
-# Corfu, Greece
 An island off Greece. Not much of a backpacker place from what I can see, but weather looks good in July :)
 
 Aqua park:

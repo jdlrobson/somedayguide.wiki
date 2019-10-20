@@ -1,4 +1,3 @@
-# Erikoussa Island, Greece
 Nice windmill. Church on hill. Chilled out. More locals then tourists.
 ![image](http://farm7.static.flickr.com/6041/5914918122_f84730b88d.jpg)
 

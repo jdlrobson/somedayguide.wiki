@@ -1,4 +1,3 @@
-# Blue eye national park, Albania
 the road down to the blue eye is pretty scary in a bus. it's very narrow and winding.
 
 Blue eye lake is very green.

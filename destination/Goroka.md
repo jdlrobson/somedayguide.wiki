@@ -1,4 +1,3 @@
-# Goroka, Papua New Guinea
 Home of the Goroka festival.
 
 http://www.youtube.com/embed/42oHjlEnuPM

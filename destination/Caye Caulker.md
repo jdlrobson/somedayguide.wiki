@@ -1,4 +1,3 @@
-# Caye Caulker, Belize
 Eat at Rasta Pasta for massive portions of tacos, burritos etc..
 
 <<image "http://farm2.static.flickr.com/1032/1350287008_292ebe6fa3.jpg" width:500>>

@@ -1,4 +1,3 @@
-# Borocay, Philippines
 This is ''the place'' for beaches.
 
 ![image](http://farm4.static.flickr.com/3047/3058963272_fd278b3bea.jpg)

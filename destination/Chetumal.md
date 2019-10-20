@@ -1,14 +1,13 @@
-# Chetumal, Mexico
-!Getting to Orange Walk
+**Getting to Orange Walk**
 Once you get to Chetumal bus station, like 3 PM take a cab to the ''New market'' where the buses that come to Belize Park and there get on a bus to Orange Walk Town. 
 If it’s about 4 PM get a taxi (you should not pay more than 80.00 Mexican pesos) to the Mexican Border and there wait for a bus to Orange Walk Town.
 
 From the Mexican Border to Orange Walk Tow it will take you about 1.5 hours. The bus fare from Chetumal to Orange Walk is $6.00BZ or $3.00USD per person.
 
-!Crossing border
+**Crossing border**
 See [Mexico to Belize](Mexico to Belize)
 
-!Other
+**Other**
 Probably worth booking a hotel in advance due to late arrival
 Possibly http://www.tripadvisor.co.uk/Hotel_Review-g317139-d311388-Reviews-Hotel_Los_Cocos-Chetumal_Yucatan_Peninsula.html
 
@@ -34,15 +33,15 @@ Duration & cost: about 1.5 hours & BZ$8.00 to Orangewalk.
 
 From [Caye Caulker, Belize] via [Belize City, Belize](Caye Caulker, Belize] via [Belize City, Belize)
 See [Belize City, Belize](Belize City, Belize)
-!Border fees
+**Border fees**
 The exit fee for departing Belize by land is US$18.75 (usually rounded to $19 by the border guys).
 Also a small fee to leave Mexico.
 Mexican tourist card MFT may be of interest
 
-!Get in
+**Get in**
 by road: [Cancun, Mexico] in 6hrs, [Playa del Carmen, Mexico](Cancun, Mexico] in 6hrs, [Playa del Carmen, Mexico) by in 5hrs
 
-!Get out
+**Get out**
 The bus station/stop at the New Market is the departure point for buses going to Belize destinations include [Corozal, Belize], [Orange Walk, Belize], [Belize City](Corozal, Belize], [Orange Walk, Belize], [Belize City) (US$1.5, US$2, US$5.5). 
 To get a bus to Belize, you can either go to ADO terminal or New Market (Nueva Mercado), the latter being probably the better choice. Taxi drives usually know where New Market is, and nowadays also from where the buses leave. Bus from New Market to Belize City costs 90 pesos and runs farely often via Orange Walk where a break of 15 minutes is usually scheduled. These buses are older and have no A/C, and they stop often. Once you arrive to New Market, someone will approach you and tell about the schedules. These guys are working for the bus company and not just there to rip you off.
 ADO terminal also has a service to Belize but it's less frequent and more expensive.

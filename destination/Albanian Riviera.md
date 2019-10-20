@@ -1,4 +1,3 @@
-# Sarandë, Albania
 <<<
 I must warn you if you go to Albania you must go with an open mind
 <<<

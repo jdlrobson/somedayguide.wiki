@@ -1,4 +1,3 @@
-# Istanbul, Turkey
 Lots of Roman ruins at Yerebatan Sarayi head
 ![image](http://farm3.static.flickr.com/2789/4019956970_57c1a2977d.jpg)
 From http://www.flickr.com/photos/sjmcdonough/4019956970/sizes/m/in/photostream/

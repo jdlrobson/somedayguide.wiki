@@ -1,4 +1,3 @@
-# Bohol, Philippines
 Recommended by [@noodlesinmysand|http://www.twitter.com/noodlesinmysand](@noodlesinmysand|http://www.twitter.com/noodlesinmysand) and Robert V.
 
 Home of the chocolate hills:

@@ -1,4 +1,3 @@
-# Vang Vieng, Laos
 Vang Vieng is a place where you can go and experience groundhog day.
 Get up late, and eat breakfast whilst watching episodes of Friends on repeat (this continues all day and takes some adjusting too).
 Get in a taxi and get dropped off at the top of a river with a tube.

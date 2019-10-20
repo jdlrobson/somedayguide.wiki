@@ -1,4 +1,3 @@
-# North Korea
 North Korea certainly looks like an unusual place to visit..
 
 http://www.youtube.com/watch?v=2KEn7AE3EwA&feature=fvw

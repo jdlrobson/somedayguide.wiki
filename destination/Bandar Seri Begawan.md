@@ -1,4 +1,3 @@
-# Bandar Seri Begawan, Brunei
 BSB is an odd place.
 
 I found it even the more stranger as at the time I was there, there was a conference going on in London about some work I did for the charity [ilga](http://ilga.org) which was effectively shaming the country for being one of the countries of the world that say homosexuality is illegal. You can see a bit of background on this project here:

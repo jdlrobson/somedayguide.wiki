@@ -1,16 +1,15 @@
-# San Francisco, USA
 So... Flying at end of September with Virgin due to drunkard flight booking. What we going to do? See [Crazy September](Crazy September).
 
 Visas - https://esta.cbp.dhs.gov/
-!Places to eat
+**Places to eat**
 Le Colonia, Vietnamese restaurant has good reviews on [trip advisor|http://www.tripadvisor.co.uk/Restaurant_Review-g580468-d950262-Reviews-Le_Colonial_Vietnamese_Restaurant-Blacktown_New_South_Wales.html](trip advisor|http://www.tripadvisor.co.uk/Restaurant_Review-g580468-d950262-Reviews-Le_Colonial_Vietnamese_Restaurant-Blacktown_New_South_Wales.html)
 http://lecolonialsf.com/
 
-!Places to get beer and be ~IDed and tip $1 per drink (or so I hear)
+**Places to get beer and be ~IDed and tip $1 per drink (or so I hear)**
 http://www.magnoliapub.com/
 http://21st-amendment.com/
 
-!Things we want to do/see
+**Things we want to do/see**
 * Alcatraz
 * Hippy hill in [Haight (hippy area)|http://wikivoyage.org/en/San_Francisco/Haight](Haight (hippy area)|http://wikivoyage.org/en/San_Francisco/Haight)
 ![image](http://farm1.static.flickr.com/31/99077856_75e32ab8ce.jpg)
@@ -41,12 +40,12 @@ Offices of Twitter, Google
 * [Noisebridge|https://www.noisebridge.net/wiki/Noisebridge](Noisebridge|https://www.noisebridge.net/wiki/Noisebridge) (via both Andrew and psd)
 * Lombard Road - Z road!
 * Japanese onsen (TUESDAY) http://www.kabukisprings.com/baths.php
-!Places to stay
+**Places to stay**
 * 9600 recommends [San Remo hotel|http://www.sanremohotel.com/](San Remo hotel|http://www.sanremohotel.com/)
 * Stuarts - my friend Stuart has a flat here. Handy.
 Maybe stay a night in Japan town here: [on tripadvisor|http://www.tripadvisor.co.uk/Hotel_Review-g60713-d113923-Reviews-Hotel_Kabuki_a_Joie_de_Vivre_hotel-San_Francisco_California.html](on tripadvisor|http://www.tripadvisor.co.uk/Hotel_Review-g60713-d113923-Reviews-Hotel_Kabuki_a_Joie_de_Vivre_hotel-San_Francisco_California.html) http://www.jdvhotels.com/hotels/sanfrancisco/kabuki
 
-!Things to explore
+**Things to explore**
 * 24th sept http://www.sflovevolution.org/home.php
 * Blues festival - http://www.polkstreetbluesfestival.com/ 24th and 25th Sept
 

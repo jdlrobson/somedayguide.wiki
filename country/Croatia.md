@@ -1,4 +1,3 @@
-# Croatia
 You can apparently survive here on a budget of 300 HRK (about £30)
 [Pula] and [Zagreb](Zagreb) are served by budget airlines
 

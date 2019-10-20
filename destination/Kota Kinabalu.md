@@ -1,4 +1,3 @@
-# Kota Kinabalu, Malaysia
 I've been here.
 I saw the biggest rat EVER.
 I had an extremely dull tour to see some mountains, but I managed to see a [rafflesia flower|http://en.wikipedia.org/wiki/Rafflesia](rafflesia flower|http://en.wikipedia.org/wiki/Rafflesia) which was awesome.

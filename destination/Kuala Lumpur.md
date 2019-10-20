@@ -1,4 +1,3 @@
-# Kuala Lumpur, Malaysia
 I flew to KL in February 2010 as part of my now [annual activity of being away from home to celebrate my birthday]. When I flew there it was my longest flight alone, and also was the start of [a trip|2010 South East Asia trip](annual activity of being away from home to celebrate my birthday]. When I flew there it was my longest flight alone, and also was the start of [a trip|2010 South East Asia trip) which would involve me travelling alone for three weeks - travelling alone is not an activity I usually do.
 
 There was nothing special about KL. It's one of those Asian cities which is modernising rapidly. It had cheap massages, some interesting markets, some interesting animals such as frogs you could eat but I will remember it for this:
