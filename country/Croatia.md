@@ -1,7 +1,3 @@
-You can apparently survive here on a budget of 300 HRK (about £30)
-[Pula] and [Zagreb](Zagreb) are served by budget airlines
+**Dubrovnik** gets a lot of attention, but thanks to the television show Game of Thrones, it contains a terrifying amount of tourists.
 
-http://www.hznet.hr provides trains around Croatia. Cheaper but slower then buses.
-
-Single flights to Croatia in June can be sought for £26-37 with Ryanair/easyjet to [Zagreb] and [Pula](Zagreb] and [Pula).
-
+Visiting **Plitvice Lakes National Park** is a no-brainer and **Zadar** with its old town and Venetian city walls (UNESCO World Heritage List) makes a good base to do that. I had to rent a car to make the journey, however I'm sure if you are willing to pay you can get a tour there.

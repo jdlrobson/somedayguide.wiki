@@ -1,11 +1,8 @@
-Palau [Belau) (1](1) is a group of islands in the Micronesia area of Oceania, to the southeast of the Philippines.
+It is a very warm island with a massive lake full of jellyfish that apparently people snorkel in called the **Jellyfish Lake**.
 
-It is a very warm island with a massive [lake full of jellyfish that apparently people snorkel in|http://en.wikipedia.org/wiki/Jellyfish_Lake](lake full of jellyfish that apparently people snorkel in|http://en.wikipedia.org/wiki/Jellyfish_Lake)
-
-![image](http://farm6.static.flickr.com/5171/5568770675_04568df5a8_z.jpg)
+![https://commons.wikimedia.org/wiki/File:Roanoke_in_Palau_(7166815811)_(2).jpg](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Roanoke_in_Palau_%287166815811%29_%282%29.jpg/640px-Roanoke_in_Palau_%287166815811%29_%282%29.jpg)
 
 Jellyfish aside, Palau itself is very pretty as this picture shows:
-![image](http://farm5.static.flickr.com/4036/4677474364_9f47d5c3fc_z.jpg)
+![https://commons.wikimedia.org/wiki/File:Palau_Islands_aerial_view.jpg](https://upload.wikimedia.org/wikipedia/commons/d/db/Palau_Islands_aerial_view.jpg)
 
-[thank you (aussieskibum|http://www.flickr.com/photos/aussieskibum/4677474364/sizes/z/in/photostream/] and [tony-chen|http://www.flickr.com/photos/tony-chen/5568770675/](aussieskibum|http://www.flickr.com/photos/aussieskibum/4677474364/sizes/z/in/photostream/] and [tony-chen|http://www.flickr.com/photos/tony-chen/5568770675/))
 
