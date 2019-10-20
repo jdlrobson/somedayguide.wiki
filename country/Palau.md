@@ -4,5 +4,3 @@ It is a very warm island with a massive lake full of jellyfish that apparently p
 
 Jellyfish aside, Palau itself is very pretty as this picture shows:
 ![https://commons.wikimedia.org/wiki/File:Palau_Islands_aerial_view.jpg](https://upload.wikimedia.org/wikipedia/commons/d/db/Palau_Islands_aerial_view.jpg)
-
-
