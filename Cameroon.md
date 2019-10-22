@@ -4,4 +4,4 @@ The palace of the **Fon of Bafut** is a major tourist attraction and is listed i
 
 There is a beautiful waterfall at **Ekom falls**.
 
-![http://www.flickr.com/photos/shooteverypig/249219786/sizes/m/in/photostream/](http://farm1.static.flickr.com/89/249219786_9c4a21c4ba.jpg)
+![https://www.flickr.com/photos/shooteverypig/249219786/sizes/m/in/photostream/](https://farm1.static.flickr.com/89/249219786_9c4a21c4ba.jpg)

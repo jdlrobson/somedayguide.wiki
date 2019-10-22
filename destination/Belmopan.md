@@ -1,2 +1,1 @@
-We had the best salbutes here by the bus station.
-
+By the bus stop grab some of Belize's best salbutes!

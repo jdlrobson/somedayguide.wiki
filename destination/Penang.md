@@ -3,7 +3,7 @@
 <<<
 
 Penang is a very pretty town. I like it a lot. Lots of old Chinese buildings, good food and some spectacular historic builders. China town's streets made me reminise of [Hoi An, Vietnam](Hoi An, Vietnam). Here I saw the biggest incense tickets I've ever seen in my life, burning outside a temple of pyromaniacs who seemed to like burning anything they could. We went to a clan house - very impressive - every walk marked with fantastic bright art work. The smells of Little India reminded me much of Singapore. Later, after Dan hired a moped we drove to a recommended restaurant... which was shut... but instead stumbled across a lion dance.
-![image](http://farm3.static.flickr.com/2761/4362520028_149ba162e2_m.jpg)
+![image](https://farm3.static.flickr.com/2761/4362520028_149ba162e2_m.jpg)
 The lion was two boys in a lion costume who manipulated it so brilliantly that it brought fear and awe with every move. They climbed on to gymnastic platforms gliding and jumping from step to step. It brought me goosebumps and according to a nearby Malay a bigger one will arrive tomorrow. I found out throughout this trip that lion dances would be occurring frequently and spontaneously so on hindsight this statement didn't surprise me.
 
 The following morning we took the bike and with the window in the hair, a law probably broken with no motorcycle license as such we were driving around Penang. We stopped at a cafe on the coast. Although this sounds glamorous the beach was pretty much road and debris. We chatted to a man on his way to work who gave us directions to a snake temple, after finishing our sticky rice with anchovies from a banana leaf we headed on our way. The snake temple was a slight disappointment, the temple had little character but lots of snakes. Adjoined to the temple was a snake zoo with 3 caged monkeys (wrong!), random rabbits (watch out for snakes), chickens and some giant tortoises. I wondered if this is where the kids were sent whilst their parents were at temple.
@@ -19,8 +19,8 @@ We later reached Batu Feringhi after a nice breezy drive through the hills where
 On our return we were heavily sunburnt. We rushed to get ready and headed for New World Park for yet another lion dance to meet some couchsurfers. We decided to get a rickshaw there, however this decision was regretted moments after boarding and some short small talk discovering that our driver was 76 years old. As he huffed and puffed, the rickshaw got slower and slower. Convinced his life was in danger, I did the right thing and offered to finish the last half of the drive. 
 
 Amazingly, he let me.
-![image](http://farm5.static.flickr.com/4045/4362509196_356309d465.jpg)
-//from [my photostream|http://www.flickr.com/photos/jdlrobson/4362509196/](my photostream|http://www.flickr.com/photos/jdlrobson/4362509196/)//
+![image](https://farm5.static.flickr.com/4045/4362509196_356309d465.jpg)
+//from [my photostream|https://www.flickr.com/photos/jdlrobson/4362509196/](my photostream|https://www.flickr.com/photos/jdlrobson/4362509196/)//
 
 I drove around the streets of Penang in a rickshaw with a 76 year old man cackling away, telling anyone on the streets who would look in disbelief at this sight that "I from London!" in an attempt at a cockney accent. I almost crashed us into the side of a car, but we finished un-scaved. 
 

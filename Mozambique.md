@@ -1,2 +1,2 @@
 Mozambique has a pretty impressive coast that you can go paragliding along:
-http://vimeo.com/24982498
+https://vimeo.com/24982498

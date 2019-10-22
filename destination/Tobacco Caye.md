@@ -3,7 +3,7 @@ Tobacco Caye is a tiny island off the coast of Belize, popular with budget trave
 Smaller than [Caye Caulker, Belize](Caye Caulker, Belize) but more chilled out.
 Dolphin's, manta rays and manatees are commonly sighted. We saw 4 dolphins off the coast and snorkling we saw an eagle ray and a stingray. We just missed seeing an octopus that had attached itself to a fishing boat's nets the night before. There were also barracudas around the reef and an osprey calls one of the huts home.
 
-![image](http://farm6.static.flickr.com/5263/5555722761_4a479b3d81.jpg)
+![image](https://farm6.static.flickr.com/5263/5555722761_4a479b3d81.jpg)
 
 The distance from Belize City keeps people away who prefer [Caye Caulker, Belize] and [Ambergris Caye, Belize](Caye Caulker, Belize] and [Ambergris Caye, Belize). This is a great options for people on a low-moderate budget.
 
@@ -16,5 +16,5 @@ From Tobacco Caye, at least one boat usually leaves around 9am each morning head
 **Get out**
 Thatch Caye resort can be stayed in for US$ 351.00 per night (for 2 people)
 
-* http://www.flickr.com/photos/jdlrobson/5555722761/sizes/m/in/photostream/
+* https://www.flickr.com/photos/jdlrobson/5555722761/sizes/m/in/photostream/
 

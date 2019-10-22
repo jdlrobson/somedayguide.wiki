@@ -1,4 +1,4 @@
 
 ## Links
 
-* Great aerial photos of Tristan da Cunha - http://www.tristandc.com/aerialtristan.php
+* Great aerial photos of Tristan da Cunha - https://www.tristandc.com/aerialtristan.php

@@ -1,14 +1,14 @@
-<<image "http://farm4.static.flickr.com/3598/3434118923_8e1e9df945.jpg" width:500>>
+<<image "https://farm4.static.flickr.com/3598/3434118923_8e1e9df945.jpg" width:500>>
 No ATMs here.
-http://wikivoyage.org/en/Tikal#Get_in
+https://wikivoyage.org/en/Tikal#Get_in
 
-http://wikivoyage.org/en/El_Remate
+https://wikivoyage.org/en/El_Remate
 In Guatemala.
 Cross the border (20 mins from San Ignacio). Guesthouse will take you there.
-[Stay here?|http://www.hotelgringoperdido.com/attractions.html]
+[Stay here?|https://www.hotelgringoperdido.com/attractions.html]
 
 **Getting there from San Ignacio**
-http://www.lacasadedondavid.com/there.html
+https://www.lacasadedondavid.com/there.html
 You can take the 9 mile ride from San Ignacio to the Belize-Guatemala border by taxi or local bus. Cross the border and get a local bus, collective minibus or taxi. Local buses run almost every hour. If you should be at the border at the time the Linea Dorada/San Juan buses are returning from Belize City or Chetumal, they can get you to the hotel entrance for about $6.
 
 Buses at Puente Ixlu (El Cruce)
@@ -25,7 +25,7 @@ organise taxi to [Tikal, Guatemala](Tikal, Guatemala).
 Buses leave El Remate at 5.30am for [Tikal](Tikal) and returning 2pm. Accommodations can make reservations US$4
 Gringo Perdido Ecological Inn  / Mirador del Duende
 
-<<image http://farm4.static.flickr.com/3635/3347059569_de9669f60e.jpg>>
+<<image https://farm4.static.flickr.com/3635/3347059569_de9669f60e.jpg>>
 The lake? image by souweine
 
 

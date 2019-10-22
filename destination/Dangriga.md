@@ -1,11 +1,5 @@
-**Treat**
-Possible treat for $790USD (4 days/3 nights for 2 people - about £85 a night per person):
-http://www.pelicanbeachbelize.com/island-packages-marine-activities/island-escape-4days-3-nights.html
-
 **Garifuna culture**
 Home of Marie Sharp's hot sauce.
-
-http://wikivoyage.org/en/Dangriga
 
 **Get in/out**
 [Belize City, Belize] via Belmopan (4.5hrs)

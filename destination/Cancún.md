@@ -1,5 +1,3 @@
-http://wikivoyage.org/en/Cancun
-
 Head to [Chetumal, Mexico](Chetumal, Mexico) (6 hour bus journey)
 Cancun Airport you can grab the 11.59pm bus to Chetumal. It arrives at 5am and you can head on out of there towards Belize with the 5am or 530am bus to Belize City both leaving at the ADO terminal in Chetumal!
 Once in Belize City you can walk or take a cab to the watertaxi terminal and enjoy the 45min ride to CC. 

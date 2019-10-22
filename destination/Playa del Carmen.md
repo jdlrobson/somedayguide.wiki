@@ -9,7 +9,7 @@ Aim to get to Chetumal before 3pm to be able to get a bus direct from the New Ma
 Based on this you should get a bus at either 07:10 (arriving 12:40) or 09:20 (arriving 13:45)
 Onwards to [Orange Walk, Belize](Orange Walk, Belize) will roughly need an extra 2.5 hours. (15:10/16:15 arrival time)
 **Timetable to Chetumal**
-(from http://www.adogl.com.mx/en/index.htm)
+(from https://www.adogl.com.mx/en/index.htm)
 All 226.00 unless stated from Playa del Carmen, Qroo.
 
 00:25, 1:50, 16:35, 18:11,  21:55, 23:58:

@@ -1,3 +1,1 @@
-Come to Bergen for access to the fjords
-http://wikivoyage.org/en/Bergen
-
+Come to Bergen for access to the fjords.

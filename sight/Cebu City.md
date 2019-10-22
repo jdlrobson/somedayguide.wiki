@@ -1,6 +1,3 @@
-I really don't want to fly into [Manila, Philippines](Manila, Philippines). This is the entrance to the Philippines for me.
+I really didn't want to fly into **Manila** so this is the entrance to the Philippines for me.
 
-http://wikivoyage.org/en/Cebu_%28city%29
-
-Cebu pacific seem to provide the cheapest flights from Singapore/Hong Kong
-
+Cebu pacific provides the cheapest flights from Singapore/Hong Kong.

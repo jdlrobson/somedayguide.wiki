@@ -9,13 +9,11 @@ See [Mexico to Belize](Mexico to Belize)
 
 **Other**
 Probably worth booking a hotel in advance due to late arrival
-Possibly http://www.tripadvisor.co.uk/Hotel_Review-g317139-d311388-Reviews-Hotel_Los_Cocos-Chetumal_Yucatan_Peninsula.html
+Possibly https://www.tripadvisor.co.uk/Hotel_Review-g317139-d311388-Reviews-Hotel_Los_Cocos-Chetumal_Yucatan_Peninsula.html
 
-http://travellr.com/questions/mexico/2973/where-can-i-find-information-about-the-carnival-in-chetumal-mexico
+https://travellr.com/questions/mexico/2973/where-can-i-find-information-about-the-carnival-in-chetumal-mexico
 
-http://wikivoyage.org/en/Chetumal
-
-Carnaval Chetumal 2011, to be held from 2 to 9 March with the theme of "Biodiversity." [see|http://translate.google.com/translate?js=n&prev=_t&hl=en&ie=UTF-8&layout=2&eotf=1&sl=auto&tl=en&u=http%3A%2F%2Fwww.opb.gob.mx%2Findex.php%3Foption%3Dcom_content%26view%3Darticle%26id%3D1778%3Ael-carnaval-2011-del-2-al-9-de-marzo-proximos%26catid%3D101%3Aportada%26Itemid%3D676](see|http://translate.google.com/translate?js=n&prev=_t&hl=en&ie=UTF-8&layout=2&eotf=1&sl=auto&tl=en&u=http%3A%2F%2Fwww.opb.gob.mx%2Findex.php%3Foption%3Dcom_content%26view%3Darticle%26id%3D1778%3Ael-carnaval-2011-del-2-al-9-de-marzo-proximos%26catid%3D101%3Aportada%26Itemid%3D676)
+Carnaval Chetumal 2011, to be held from 2 to 9 March with the theme of "Biodiversity." [see|https://translate.google.com/translate?js=n&prev=_t&hl=en&ie=UTF-8&layout=2&eotf=1&sl=auto&tl=en&u=http%3A%2F%2Fwww.opb.gob.mx%2Findex.php%3Foption%3Dcom_content%26view%3Darticle%26id%3D1778%3Ael-carnaval-2011-del-2-al-9-de-marzo-proximos%26catid%3D101%3Aportada%26Itemid%3D676](see|https://translate.google.com/translate?js=n&prev=_t&hl=en&ie=UTF-8&layout=2&eotf=1&sl=auto&tl=en&u=http%3A%2F%2Fwww.opb.gob.mx%2Findex.php%3Foption%3Dcom_content%26view%3Darticle%26id%3D1778%3Ael-carnaval-2011-del-2-al-9-de-marzo-proximos%26catid%3D101%3Aportada%26Itemid%3D676)
 
 See [Museo de la Cultura Maya](Museo de la Cultura Maya)
 
@@ -23,11 +21,11 @@ There be beach here but not much else. @benjam
 Chetumal is quite safe. Since there are not a lot of tourists, you can easily get through a week without anyone trying to fool you. Taxi drivers don't usually try to drive you into places more expensive than what you are looking for. English is not widely spoken.
 
 To [Orange Walk, Belize](Orange Walk, Belize)
-from http://www.lonelyplanet.com/thorntree/thread.jspa?threadID=1743214:
+from https://www.lonelyplanet.com/thorntree/thread.jspa?threadID=1743214:
 Regular buses depart Chetumal's Nuevo Mercado every half hour beginning at 4:00 am; last departure at 5:45 pm. 
 There are several bus lines on this route, Tillets, Gilharry, Venus and others. 
 The fare is about BZ$5.00 or $6.00 and takes 2hrs?
-2. Premier Lines provides express bus service between Belize City and Chetumal. The buses are a bit better than the Bluebird school buses and some are first-class type; all have air-conditioning though it might not function. There are stops for passengers at Orange Walk and Corozal. http://www.nationaltransportbelize.com/
+2. Premier Lines provides express bus service between Belize City and Chetumal. The buses are a bit better than the Bluebird school buses and some are first-class type; all have air-conditioning though it might not function. There are stops for passengers at Orange Walk and Corozal. https://www.nationaltransportbelize.com/
 Depart Chetumal ADO bus terminal: 10:45 am, 1:45 pm and 4:45 pm.
 Duration & cost: about 1.5 hours & BZ$8.00 to Orangewalk.
 
