@@ -1,0 +1,2 @@
+"Tibet seemed too vast and inaccessible and strange for anyone to possess it. It looked wonderful to me, like the last place on Earth; like a polar ice cap, but emptier."
+~ Paul Theroux, Riding the Iron Rooster
