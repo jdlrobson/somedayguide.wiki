@@ -1,0 +1,1 @@
+The train station lockers are our favourite part of traveling in Japan. Put your belongings in one and take a day+night bag and ride the train (easiest and cheapest with a JR rail pass) and see where you end up in the country. I took some ambitious day trips such as **Tottoro** from **Osaka** and **Kobe** to rabbit island this way.
