@@ -1,0 +1,4 @@
+It's worth going here simply for the Delirium Cafe with its huge beer menu. We're also big Tin Tin fans so check out the **Musée Hergé**!
+
+[Delirium Cafe](https://www.deliriumcafe.be/)
+
