@@ -1,9 +1,9 @@
 Hallstatt in Austria is something out of a dream.
 
-The view was awesome
 ![https://www.flickr.com/photos/jdlrobson/4763454922/](https://farm5.static.flickr.com/4120/4763454922_ed92c97094.jpg)
 
-... as was the hiking. I went off on my own into alpine forests.
+... the hiking is wonderful. I went off on my own into alpine forests.
+
 ![https://www.flickr.com/photos/jdlrobson/4763456400](https://farm5.static.flickr.com/4140/4763456400_70c73659a8.jpg)
 
 ...and there is plenty of nature to see.
