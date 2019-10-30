@@ -1,2 +1,1 @@
-A flight into here is £23 with Ryanair.. good for [Croatia](Croatia)
-
+A good jumping off point for visits to both **Italy** and **Croatia**. Ryanair flies here.
