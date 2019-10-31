@@ -1,0 +1,1 @@
+If you don't want to fly into **Manila** consider flying in here from **Singapore** or **Hong Kong**. Find a karaoke bar and impress the locals with your singing voice.
