@@ -1,2 +1,1 @@
-When I stayed here I saw trippy water puppets, went to [Sapa, Vietnam] and [Halong Bay, Vietnam](Sapa, Vietnam] and [Halong Bay, Vietnam).
-
+Watch the water puppets for a trippy experience. Find out about the supernatural turtle in the middle of the lake. Skip Halong Bay if you have to in favour of an unforgettable trip north to **Sa Pa**.
