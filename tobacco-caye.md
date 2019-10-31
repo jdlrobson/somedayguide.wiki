@@ -4,7 +4,7 @@ Dolphin's, manta rays and manatees are commonly sighted. I saw 4 dolphins off th
 
 ![https://www.flickr.com/photos/jdlrobson/5555722761/sizes/m/in/photostream/](https://farm6.static.flickr.com/5263/5555722761_4a479b3d81.jpg)
 
-The island is extremely small and to be honest if you get bored with a lack of choice 2 nights is plenty. People tend to eat in their hotels due to the size. It's a great place to just chill and enjoy the sun and sea but not much else. We played volleyball with the workers on the island every evening around 6pm. Even in just 3 days you'll get to know everyone on the island.
+The island is extremely small and to be honest if you get bored with a lack of choice 2 nights is plenty. People tend to eat in their hotels due to the size. It's a great place to just chill and enjoy the sun and sea but not much else. I played volleyball with the workers on the island every evening around 6pm. Even in just 3 days you'll get to know everyone on the island.
 
 The distance from Belize City keeps people away who prefer **Caye Caulker** and **Ambergris Caye**. This is a great options for people on a low-moderate budget looking to do nothing.
 
