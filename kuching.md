@@ -1,0 +1,1 @@
+Head to the riverfront for a good sunset and the call for prayer at the Masjid India Kuching.
