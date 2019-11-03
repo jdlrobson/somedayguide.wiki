@@ -1,0 +1,1 @@
+This is an expensive 5 star hotel resort belonging to Aman Resorts. If you like that kind of thing maybe you'll want to visit.
