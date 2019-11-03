@@ -1,7 +1,4 @@
 
-https://wikidata.org/wiki/Q2118373
-https://wikidata.org/wiki/Q2920415
-https://wikidata.org/wiki/Q713926
 https://wikidata.org/wiki/Q2091148
 https://wikidata.org/wiki/Q211614
 https://wikidata.org/wiki/Q3135945
