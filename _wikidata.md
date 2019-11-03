@@ -1,9 +1,5 @@
 # countries
 
-https://wikidata.org/wiki/Q5101062
-https://wikidata.org/wiki/Q7824234
-https://wikidata.org/wiki/Q2770471
-https://wikidata.org/wiki/Q5287736
 https://wikidata.org/wiki/Q12410658
 https://wikidata.org/wiki/Q5601887
 https://wikidata.org/wiki/Q2118373
