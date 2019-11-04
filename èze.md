@@ -1,0 +1,1 @@
+Someday we'll go and visit the **Jardin botanique d'Èze** a garden perched high above overlooking the Mediterranean sea. The garden pathways will teach us about Eze's artistic heritage.
