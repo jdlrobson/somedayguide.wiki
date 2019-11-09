@@ -4,7 +4,7 @@ I met my now wife Linzy here and she probably would have stayed in **Lijang** fo
 
 If you have the good fortune to be here, escape the city.  Head to **Dali** or **Lijang** or **Shangri La** and see the world at its most content. 
 
-Check out the **Yunnan Chuxiong Yuanmou Earth Forest** for incredible scenery.
+Check out the **Yunnan Chuxiong Yuanmou Earth Forest** in **Yuanmou** for incredible scenery.
 
 https://www.instagram.com/p/BtByHuNAVga
 
