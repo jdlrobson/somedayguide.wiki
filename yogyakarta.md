@@ -1,0 +1,1 @@
+We loved this little city. It's your jumping off point for **Gereja Ayam** and **Borobudur**.
