@@ -1,4 +1,3 @@
-A four hour drive from **San Francisco**. Yosemite is very popular. If you want to avoid the crowds consider California's most underrated park **Mount Lassen National Park**.
+https://www.instagram.com/p/B2zlO-iHQCo
 
-**Lake Tahoe** is nearby and equally beautiful.
-
+https://www.instagram.com/p/B2xctSGnTQx
