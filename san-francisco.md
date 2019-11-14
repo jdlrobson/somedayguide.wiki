@@ -22,9 +22,9 @@ https://www.instagram.com/p/Bs3c7Dsjq2W
 
 https://www.instagram.com/p/B1DPjzVASLR
 
-https://www.instagram.com/p/B0xKRPZAEV-
+https://www.instagram.com/p/B0xKRPZAEV-/
 
-https://www.instagram.com/p/B0fG4PEg2G_
+https://www.instagram.com/p/B0fG4PEg2G_/
 
 https://www.instagram.com/p/Bz6DWcNgGBH
 
@@ -34,7 +34,7 @@ https://www.instagram.com/p/BxD6fLcHgOS
 
 https://www.instagram.com/p/BwBIjmEnXKx
 
-https://www.instagram.com/p/Bv-A5h2nGq_
+https://www.instagram.com/p/Bv-A5h2nGq_/
 
 https://www.instagram.com/p/BuPPyLOnwPf
 
