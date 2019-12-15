@@ -1,3 +1,7 @@
+We spent our time here relaxing in Saint George's near the Morne Rouge / BBC beach. The Grand Anse beach is a short stone throwaway. There's not really much to do in Grenada and that's probably why we liked it :)
+
+https://www.instagram.com/p/B56fwmfA4Cz/
+
 https://www.instagram.com/p/B5tjwcMAFF2
 https://www.instagram.com/p/B5snCuGgnsh
 https://www.instagram.com/p/B5wdwlLgV6r
