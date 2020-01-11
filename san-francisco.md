@@ -1,4 +1,5 @@
-We live here! Where to start?!? This foggy city is the place we call home.
+San Francisco - this foggy city is the place we call home. Where to start with introducing you to its wonders?
+
 https://www.instagram.com/p/B6EyDjtge-5/
 
 https://www.instagram.com/p/B1W43ADHnB8
