@@ -1,0 +1,1 @@
+I lived here back in 2011. My favorite pastime was a Saturday of walking. Take a walk along the Pantiles and then out to the rocks near High Brooms. See the steam train pass you by, the bluebells ringing the forest and continue on to Groombridge Place. Finish up your walk with a beer in the Ragged Trousers.
