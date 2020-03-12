@@ -2,8 +2,10 @@ Singapore is Linzy's home and at the current time, we're visiting this city ever
 
 https://www.instagram.com/p/BwtHLMJDh-0
 
-https://www.instagram.com/p/BwmaYw5n-59
+https://www.instagram.com/p/BwmaYw5n-59/
+
 https://www.instagram.com/p/BGiie1Us2ME/
+
 https://www.instagram.com/p/BGbvrNeM2Kb/
 
 https://www.instagram.com/p/BwiYvzZnKDW
